@@ -1,0 +1,100 @@
+Je veux que tu me génères un projet complet avec l’architecture suivante :
+
+----------------------------------------------------------
+🟦 BACKEND : FLASK + SOCKET.IO
+----------------------------------------------------------
+
+1. Crée un backend Flask avec :
+   - Flask-SocketIO
+   - eventlet
+   - flask-cors
+
+2. Le backend doit envoyer toutes les 5 secondes un event Socket.IO nommé "kpi_update" contenant les données suivantes :
+
+{
+  "gross_profit": 99,
+  "expense_ratio": 104,
+  "roi": 130,
+  "net_profit": 85,
+  "gpm_percent": 40,
+  "expense_percent": 30,
+  "roi_percent": 20,
+  "net_percent": 10,
+  "indicator_gpm": 45,
+  "indicator_expense": 20,
+  "indicator_roi": 15,
+  "process_optimization": 80,
+  "revenue_growth": {
+    "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+    "series1": [420, 310, 400, 320, 340, 380],
+    "series2": [250, 280, 210, 260, 300, 350]
+  }
+}
+
+3. Ajoute une route "/" qui renvoie "Backend OK".
+
+4. Configure CORS pour autoriser le front.
+
+5. Utilise `socketio.start_background_task` pour envoyer les KPIs automatiquement.
+
+----------------------------------------------------------
+🟩 FRONTEND : REACT + TAILWIND CSS + SOCKET.IO CLIENT + CHART.JS
+----------------------------------------------------------
+
+Crée une application React (Vite ou Create React App).
+
+⚡ Le design DOIT être identique à cette image :
+Dashboard KPI moderne :
+- 4 cards KPIs en haut
+- 1 graphique en barres (Revenue Growth)
+- 3 gauges circulaires
+- 1 barre horizontale (Process Optimization)
+
+Structure demandée :
+
+🔹 **Components/KpiCard.jsx**
+Card KPI avec :
+- Titre
+- Valeur en jaune (ex: "$99M")
+- Sous-texte "From Last Period"
+- Semicircle gauge (40%, 30%, etc.)
+
+🔹 **Components/SemiGauge.jsx**
+Une jauge semi-circulaire stylée (bleu + gris clair).
+
+🔹 **Components/CircleGauge.jsx**
+Une jauge circulaire pour les indicateurs (45%, 20%, 15%).
+
+🔹 **Components/ProgressBar.jsx**
+Barre horizontale arrondie, fond bleu + progression jaune.
+
+🔹 **Components/RevenueChart.jsx**
+Graphique barres Chart.js avec deux séries.
+
+🔹 **Dashboard.jsx**
+Assemble tout le dashboard avec un layout moderne Tailwind :
+- Grid responsive comme sur l’image
+- Fond gris très clair
+- Cards blanches avec coins arrondis
+
+🔹 **Socket configuration**
+Le front doit se connecter à :
+http://127.0.0.1:5000 via Socket.IO
+
+À chaque event "kpi_update", le dashboard doit se mettre à jour en temps réel.
+
+----------------------------------------------------------
+🧩 Ce que je veux obtenir au final :
+----------------------------------------------------------
+
+1. Un backend Flask complet (un fichier app.py)
+2. Un frontend React complet avec :
+   - Tailwind configuré
+   - Tous les components
+   - Connexion socket automatique
+   - Dashboard identique au design
+3. Le dashboard doit afficher les KPI qui changent en temps réel
+4. Code propre, bien organisé, lisible  
+5. Aucun lorem ipsum : utilise les vraies valeurs envoyées par Flask
+
+Génère tout le code maintenant.
