@@ -21,15 +21,15 @@ export default function Dashboard() {
       <div className="max-w-7xl mx-auto space-y-8">
         
         <header className="mb-8 text-center relative">
-          <h1 className="text-3xl md:text-4xl font-bold tracking-tight mb-2">Financial Indicator</h1>
+          <h1 className="text-3xl md:text-4xl font-bold tracking-tight mb-2">Indicateurs Financiers</h1>
           {!isConnected && (
              <div className="absolute top-0 right-0 text-[10px] bg-yellow-100 text-yellow-700 px-2 py-1 rounded-full">
-               Demo Mode (Simulated Data)
+               Mode Démo (Données Simulées)
              </div>
           )}
           {isConnected && (
              <div className="absolute top-0 right-0 text-[10px] bg-green-100 text-green-700 px-2 py-1 rounded-full">
-               Connected to Backend
+               Connecté au Backend
              </div>
           )}
         </header>
@@ -37,25 +37,25 @@ export default function Dashboard() {
         {/* Top Row: KPI Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <KpiCard 
-            title="Gross Profit Margin" 
+            title="Marge Brute" 
             value={`$${data.gross_profit}M`} 
             percent={data.gpm_percent} 
             trendValue="+ 35%"
           />
           <KpiCard 
-            title="Expense Ratio" 
+            title="Ratio des Dépenses" 
             value={`$${data.expense_ratio}M`} 
             percent={data.expense_percent} 
             trendValue="+ 65%"
           />
           <KpiCard 
-            title="Return on Investment" 
+            title="Retour sur Investissement" 
             value={`$${data.roi}M`} 
             percent={data.roi_percent} 
             trendValue="+ 25%"
           />
           <KpiCard 
-            title="Net Profit Margin" 
+            title="Marge Nette" 
             value={`$${data.net_profit}M`} 
             percent={data.net_percent} 
             trendValue="+ 15%"

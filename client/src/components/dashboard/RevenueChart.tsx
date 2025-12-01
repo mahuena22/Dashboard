@@ -30,7 +30,7 @@ export function RevenueChart({ labels, series1, series2 }: RevenueChartProps) {
     labels,
     datasets: [
       {
-        label: 'Revenue',
+        label: 'Revenus',
         data: series1,
         backgroundColor: 'hsl(217, 91%, 60%)', // Primary Blue
         borderRadius: 4,
@@ -38,7 +38,7 @@ export function RevenueChart({ labels, series1, series2 }: RevenueChartProps) {
         categoryPercentage: 0.8,
       },
       {
-        label: 'Target',
+        label: 'Objectif',
         data: series2,
         backgroundColor: 'hsl(45, 93%, 47%)', // Secondary Yellow
         borderRadius: 4,
@@ -108,7 +108,7 @@ export function RevenueChart({ labels, series1, series2 }: RevenueChartProps) {
   return (
     <Card className="h-full border-none shadow-sm rounded-3xl">
       <CardHeader className="pb-2">
-        <CardTitle className="text-lg font-medium">Revenue Growth</CardTitle>
+        <CardTitle className="text-lg font-medium">Croissance des Revenus</CardTitle>
       </CardHeader>
       <CardContent className="h-[250px] md:h-[300px]">
         {/* @ts-ignore - chart.js types can be finicky */}

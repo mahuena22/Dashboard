@@ -61,13 +61,13 @@ export function IndicatorGauges({ gpm, expense, roi }: IndicatorGaugesProps) {
   return (
     <Card className="border-none shadow-sm rounded-3xl">
       <CardHeader className="pb-2">
-        <CardTitle className="text-lg font-medium">Indicator</CardTitle>
+        <CardTitle className="text-lg font-medium">Indicateurs</CardTitle>
       </CardHeader>
       <CardContent className="pt-4 pb-8">
         <div className="flex justify-between items-start gap-2">
-          <CircleGauge percent={gpm} label="Gross Profit Margin" />
-          <CircleGauge percent={expense} label="Expense Ratio" />
-          <CircleGauge percent={roi} label="Return on Investment" />
+          <CircleGauge percent={gpm} label="Marge Brute" />
+          <CircleGauge percent={expense} label="Ratio Dépenses" />
+          <CircleGauge percent={roi} label="Retour sur Inv." />
         </div>
       </CardContent>
     </Card>
