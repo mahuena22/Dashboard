@@ -9,8 +9,8 @@ export function ProcessOptimization({ percent }: ProcessOptimizationProps) {
     <Card className="bg-primary text-primary-foreground border-none shadow-md rounded-3xl overflow-hidden">
       <CardContent className="p-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="flex flex-col">
-          <h3 className="text-lg font-medium leading-none mb-1">Optimisation</h3>
-          <h3 className="text-lg font-medium leading-none">des Processus</h3>
+          <h3 className="text-lg font-medium leading-none mb-1">Process</h3>
+          <h3 className="text-lg font-medium leading-none">Optimalization</h3>
         </div>
         
         <div className="flex-1 w-full flex items-center gap-4">

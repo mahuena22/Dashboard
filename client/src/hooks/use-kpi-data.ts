@@ -17,7 +17,7 @@ const generateMockData = () => {
     indicator_roi: 10 + Math.floor(Math.random() * 10),
     process_optimization: 75 + Math.floor(Math.random() * 10),
     revenue_growth: {
-      labels: ["Jan", "Fév", "Mar", "Avr", "Mai", "Juin"],
+      labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
       series1: Array.from({ length: 6 }, () => 300 + Math.floor(Math.random() * 150)),
       series2: Array.from({ length: 6 }, () => 200 + Math.floor(Math.random() * 150))
     }

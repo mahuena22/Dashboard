@@ -59,7 +59,7 @@ interface KpiCardProps {
   trendValue?: string;
 }
 
-export function KpiCard({ title, value, percent, trendLabel = "Période précédente", trendValue = "+ 35%" }: KpiCardProps) {
+export function KpiCard({ title, value, percent, trendLabel = "From Last Period", trendValue = "+ 35%" }: KpiCardProps) {
   return (
     <Card className="border-none shadow-sm hover:shadow-md transition-shadow rounded-3xl">
       <CardContent className="p-6 flex items-center justify-between">
