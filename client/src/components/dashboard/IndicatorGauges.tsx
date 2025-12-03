@@ -32,7 +32,7 @@ const CircleGauge = ({ percent, label }: CircleGaugeProps) => {
             r={radius}
             fill="none"
             stroke="currentColor"
-            strokeWidth="8"
+            strokeWidth="10"
             className="text-primary transition-all duration-1000 ease-out"
             strokeDasharray={circumference}
             strokeDashoffset={offset}
@@ -44,7 +44,7 @@ const CircleGauge = ({ percent, label }: CircleGaugeProps) => {
         </div>
         {/* Decorative dot at end of progress - simpler to skip for rapid prototype, but adds style */}
       </div>
-      <span className="text-xs font-medium text-center text-muted-foreground max-w-[80px] leading-tight">
+      <span className="text-[10px] font-medium text-center text-muted-foreground/80 max-w-[80px] leading-tight mt-1">
         {label}
       </span>
     </div>
@@ -59,11 +59,11 @@ interface IndicatorGaugesProps {
 
 export function IndicatorGauges({ gpm, expense, roi }: IndicatorGaugesProps) {
   return (
-    <Card className="border-none shadow-sm rounded-3xl">
-      <CardHeader className="pb-2">
-        <CardTitle className="text-lg font-medium">Indicator</CardTitle>
+    <Card className="border-none shadow-sm rounded-[2rem]">
+      <CardHeader className="pb-0 pt-6 px-6">
+        <CardTitle className="text-sm font-medium text-muted-foreground">Indicator</CardTitle>
       </CardHeader>
-      <CardContent className="pt-4 pb-8">
+      <CardContent className="pt-6 pb-8 px-6">
         <div className="flex justify-between items-start gap-2">
           <CircleGauge percent={gpm} label="Gross Profit Margin" />
           <CircleGauge percent={expense} label="Expense Ratio" />

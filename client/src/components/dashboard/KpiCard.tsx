@@ -61,21 +61,23 @@ interface KpiCardProps {
 
 export function KpiCard({ title, value, percent, trendLabel = "From Last Period", trendValue = "+ 35%" }: KpiCardProps) {
   return (
-    <Card className="border-none shadow-sm hover:shadow-md transition-shadow rounded-3xl">
-      <CardContent className="p-6 flex items-center justify-between">
-        <div className="space-y-2">
-          <div className="flex items-center gap-2">
-             <h3 className="text-sm font-medium text-muted-foreground">{title}</h3>
-             <span className="text-[10px] bg-blue-50 text-blue-600 px-1.5 py-0.5 rounded-full font-medium">{trendValue}</span>
-          </div>
-          
-          <div className="flex flex-col">
-            <span className="text-3xl font-bold text-secondary font-sans">{value}</span>
-            <span className="text-xs text-muted-foreground mt-1">{trendLabel}</span>
-          </div>
+    <Card className="border-none shadow-sm hover:shadow-md transition-shadow rounded-[2rem] p-1">
+      <CardContent className="p-6 flex flex-col h-full justify-between">
+        <div className="flex justify-between items-start w-full mb-2">
+           <h3 className="text-sm font-medium text-muted-foreground leading-tight max-w-[60%]">{title}</h3>
+           <span className="text-[10px] bg-blue-50 text-blue-600 px-2 py-1 rounded-full font-bold">{trendValue}</span>
         </div>
         
-        <SemiCircleGauge percent={percent} colorClass="text-primary" />
+        <div className="flex items-end justify-between w-full">
+          <div className="flex flex-col mb-1">
+            <span className="text-3xl font-bold text-secondary font-sans tracking-tight">{value}</span>
+            <span className="text-[10px] text-muted-foreground mt-1 font-medium">{trendLabel}</span>
+          </div>
+          
+          <div className="-mb-2 -mr-2">
+             <SemiCircleGauge percent={percent} colorClass="text-primary" />
+          </div>
+        </div>
       </CardContent>
     </Card>
   );

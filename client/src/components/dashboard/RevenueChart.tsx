@@ -106,11 +106,11 @@ export function RevenueChart({ labels, series1, series2 }: RevenueChartProps) {
   };
 
   return (
-    <Card className="h-full border-none shadow-sm rounded-3xl">
-      <CardHeader className="pb-2">
+    <Card className="h-full border-none shadow-sm rounded-[2rem] p-2">
+      <CardHeader className="pb-2 pt-6 px-6">
         <CardTitle className="text-lg font-medium">Revenue Growth</CardTitle>
       </CardHeader>
-      <CardContent className="h-[250px] md:h-[300px]">
+      <CardContent className="h-[250px] md:h-[300px] px-4 pb-4">
         {/* @ts-ignore - chart.js types can be finicky */}
         <Bar data={data} options={options} />
       </CardContent>
